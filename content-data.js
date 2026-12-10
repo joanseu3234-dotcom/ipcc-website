@@ -1,9 +1,9 @@
 // IPCC 內容資料 — 由後台管理系統自動產生，請勿手動修改
-// 最後發布：2026/12/10 18:01:34
+// 最後發布：2026/12/10 18:18:16
 
 window.IPCC_CONTENT_DATA = {
-  "__ts": 1796896894400,
-  "__published": "2026/12/10 18:01:34",
+  "__ts": 1796897896859,
+  "__published": "2026/12/10 18:18:16",
   "ipcc_news": [
     {
       "tab": "news",
@@ -1228,6 +1228,56 @@ window.IPCC_CONTENT_DATA = {
       "order": 13,
       "seo_title": "2026 客服中心 KPI 趨勢：接通時間口徑、真人接手案件變難、AHT 與滿意度落差及年終營運檢討重點",
       "seo_description": "AI客服上線後，客服中心的接通時間、AHT 與 FCR 該怎麼重新計算？本期解析美國社會安全局數據、Gartner 調查與淘寶實地實驗論文，說明客戶體驗與營運指標的落差，附台灣企業五個 KPI 落地建議與完整出處。",
+      "og_image": ""
+    },
+    {
+      "id": "mxhelvsea40uy",
+      "slug": "cx-omnichannel-handoff-gaps-peak-season-2026",
+      "title": "八成 CX 主管承認轉接卡關、77% 黑色星期五購物者因不信任配送退貨放棄購買：2026 年底旺季客戶體驗的全通路斷點與修補順序",
+      "excerpt": "SAP 調查美德兩國 4,800 位 CX 從業者與決策者，八成 CX 主管表示顧客遇過跨團隊或跨通路的轉接卡關；僅 6% 美國決策者認為相關系統已全面串通。DHL 調查 29 國 29,000 名網購者與 5,800 家電商，77% 黑色星期五購物者表示若不信任配送或退貨服務商，會放棄購買。本期整理近期國內外研究機構調查與客戶體驗動態，說明年底旺季前企業該先修補哪些全通路斷點，並提出五個落地建議",
+      "author": "東州集團",
+      "category": "客戶體驗",
+      "tags": [
+        "客戶體驗",
+        "全通路客服",
+        "跨通路轉接",
+        "購後體驗",
+        "AI客服",
+        "客服中心",
+        "旺季營運"
+      ],
+      "cover_image": "https://lh3.googleusercontent.com/d/1haHl34llmuGrwRElhr2FN-POOkhH2NTI=w1200",
+      "content_markdown": "八成 CX 主管承認轉接卡關、77% 黑色星期五購物者因不信任配送退貨放棄購買：2026 年底旺季客戶體驗的全通路斷點與修補順序\n先講結論。近期國內外研究機構調查與產業動態指向同一件事：客戶體驗的落差多半發生在通路與部門的交界處，前台介面反而不是主因。SAP 調查美德兩國 4,800 位 CX 從業者與決策者，八成 CX 主管表示顧客遇過跨團隊或跨通路的轉接卡關，僅 6% 美國決策者認為相關系統已全面串通；DHL 調查指出，77% 黑色星期五購物者表示若不信任配送或退貨服務商，會放棄購買；台灣第 5 屆客服中心大評鑑也把「跨通路承接」列為年度趨勢。年底旺季進線量最高，企業應先盤點斷點，再決定 AI 與人力的配置。\nTL;DR｜本期五個重點\n系統沒串起來，轉接就會卡關。 SAP 調查 4,800 位美德兩國 CX 從業者，八成主管表示顧客遇過轉接卡關，僅 6% 美國決策者認為系統已全面串通（CX Dive，2026-11-19）。\nCX 系統由 IT 拍板，成果由 CX 部門負責。 8x8 調查五國約 2,500 位 CIO 與 CTO，美國科技主管受訪者中 65% 表示 CIO 是 CX 科技的主要決策者（CX Dive，2026-11-17）。\n旺季成交取決於購後信任。 DHL 調查 29 國 29,000 名網購者與 5,800 家電商，88% 黑色星期五購物者已使用或計畫使用 AI 比價，77% 表示若不信任配送或退貨服務商，會放棄購買（2026-11-19）。\nAI 生成內容會削弱購買信心。 Baymard 調查 2,273 位美國網購者，60% 表示得知商品圖由 AI 生成會降低購買信心，其中 17% 表示信心不足到不會購買（2026-10-27）。\n台灣：評鑑把跨通路承接列為趨勢。 第 5 屆台灣客服中心大評鑑以 25 名神秘客實測 146 家企業，9 家獲金獎（2026-11-18）。\n一、SAP 調查：八成主管承認轉接卡關，系統全串通只有 6%\nCX Dive 2026 年 11 月 19 日報導 SAP 前一週發布的調查，對象為美國與德國 4,800 位 CX 從業者與決策者。僅 6% 的美國決策者表示，所有相關系統已串通到員工與 AI 能沿著整段客戶旅程協調處理；八成 CX 主管表示顧客遇過跨團隊或跨通路的轉接卡關或失敗；四分之三表示員工必須在多個系統間搜尋、手動核對資料，或等待其他團隊回覆（[CX Dive](https://www.customerexperiencedive.com/news/most-companies-use-ai-cx-silos-next-step-connecting-them/875083/)）。此為廠商調查，未揭露施測期間。\n東州集團觀點：專員要切換多個系統才能回答一個問題，AHT 拉長、FCR 下降，顧客也得重複說明。建議企業先畫出前五大進線原因的處理路徑，標出每一次換系統、換部門的節點，優先打通查詢量最大的兩到三個節點，再談 AI 自動處理。\n二、誰為客戶體驗負責：8x8 調查與 NRG Energy 的做法\nCX Dive 11 月 17 日報導 8x8 對五國約 2,500 位 CIO 與 CTO 的調查，美國受訪者中 65% 表示 CIO 是 CX 科技的主要決策者，CTO 占 18%，CMO 占 14%（[CX Dive](https://www.customerexperiencedive.com/news/cio-own-cx-tech-decision-cx-leaders-own-outcome/874804/)）。另一篇 11 月 16 日報導則介紹 NRG Energy：服務 800 萬名顧客，CX 團隊僅 12 人、隸屬行銷部門，以中心輻射式模式與各事業單位合作，並建議以三年路線圖推動（[CX Dive](https://www.customerexperiencedive.com/news/energy-company-cx-drive-customer-retention/874683/)）。\n東州集團觀點：系統選型由 IT 決定、體驗成果由客服與行銷承擔，兩邊目標不一致時，上線後常出現「功能有了、流程沒改」。建議企業在 CX 專案啟動時就指定單一負責主管，把 FCR、重複進線率與客訴量寫進 IT 與客服共同的驗收指標。\n三、DHL 調查：旺季顧客用 AI 比價，成交取決於配送與退貨信任\nDHL 集團 11 月 19 日發布《2026 電商趨勢報告》，調查 29 個國家 2.9 萬名網購者與 5,800 家電商：88% 的黑色星期五購物者已經或計畫用 AI 比價，47% 用過 AI 聊天或虛擬助理瀏覽或購物；用 AI 輔助的購物者有 50% 在黑五下單，傳統比價者為 42%；77% 表示若不信任配送或退貨服務商，會放棄購買（[DHL Group](https://group.dhl.com/en/media-relations/press-releases/2026/nearly-nine-in-ten-shoppers-use-or-plan-to-use-ai-to-find-the-best-price.html)）。\n東州集團觀點：旺季客服進線有很大比例來自「我的包裹在哪裡」與退換貨。建議企業在旺季前把物流狀態、退貨規則與退款進度串進客服系統與自助查詢，讓專員與 AI 都能直接回答；退貨相關進線另設分類統計，作為檢討物流夥伴與退貨政策的依據。\n四、Baymard 調查：六成網購者得知商品圖由 AI 生成會降低購買信心\n美國電商使用者體驗研究機構 Baymard 2026 年 10 月 27 日發布量化調查，6 月訪問 2,273 位美國網購者：60% 表示若得知商品圖由 AI 生成，購買信心會下降，其中 17% 表示信心不足到不會購買；僅 18% 表示不受影響。同一調查中，比較商品規格、查詢庫存時多數人偏好 AI 聊天機器人（63%、59%），但遇到商品損壞或錯誤、訂單延遲或遺失、運費或帳單錯誤時，分別有 69%、67%、66% 偏好真人客服（[Baymard](https://baymard.com/research-articles/ai-engagement-quantitative-ux-insights-2026)）。\n東州集團觀點：消費者接受 AI 協助找資訊，出了問題則要找真人；商品圖與實物不符，也會直接轉成退貨與客訴進線。建議電商與零售企業把 AI 生成內容標示納入上架規範；客服端把「與圖片不符」設為獨立客訴代碼，並讓訂單異常類進線優先接到真人，不先經過多層機器人問答。\n五、Forrester 2026 CX Index：美國客戶體驗四年來首度回升，情感面帶頭\nForrester 首席分析師 Pete Jacques 2026 年 8 月 3 日發文說明 2026 年美國 CX Index 結果：在連續四年下滑後，整體客戶體驗品質出現 2021 年以來首次年增，主要由情感面帶動，情感品質年增 1.4 個百分點；2025、2026 年都受評的 225 個品牌中，26% 顯著進步、7% 顯著退步，整體分數仍略低於 2024 年（[Forrester](https://www.forrester.com/blogs/emotion-leads-cx-quality-rebound-in-the-us/)）。此為研究機構年度指數，列為背景資料。\n東州集團觀點：情感面指的是客戶在互動中是否感到被重視、被理解，跨通路轉接時要客戶重講一次，最容易拉低這一項。建議企業在滿意度調查之外，加問「這次是否需要重複說明」與「是否感覺被重視」，並把結果拆到通路與轉接節點，找出情感分數最低的環節優先改善。\n六、台灣：客服中心大評鑑把「跨通路承接」列為年度趨勢\n第 5 屆台灣客服中心大評鑑 11 月 18 日頒獎，由台灣服務稽核協會主辦，動員 25 名神秘客實測 9 大業種 146 家企業，9 家獲得金獎，並歸納三大趨勢：AI 客服從回答問題走向完成顧客任務、跨通路承接、從標準服務走向預判需求（[匯流新聞網](https://cnews.com.tw/204261118a07/)）。頒獎論壇上，國泰人壽表示，可用語音或文字掌握的客戶聲音已做到全量檢視，簡單問題由智慧客服回答、較難的轉真人（[工商時報](https://www.ctee.com.tw/news/20261119700142-439901)）；資策會 MIC 分析師專文轉引，KDDI 文字客服問題解決率 85%、Air India 不需轉真人比例 97%（未追溯原始出處）（[工商時報](https://www.ctee.com.tw/news/20261118700159-431307)）。\n東州集團觀點：國際案例的高自助解決率，前提是知識庫與後端系統已經整合。台灣企業可用神秘客的方法自我檢測：同一個問題分別從電話、LINE、官網詢問，比對答案是否一致、換通路後是否需要重講一次，再據此排定改善順序。\n東州集團觀點｜台灣企業客戶體驗與全通路的 5 個落地建議\n先畫斷點地圖。 針對前五大進線原因，標出換系統、換部門、換通路的節點，以進線量排序優先打通。\n指定單一負責主管。 CX 專案由一位主管對成果負責，IT 與客服共用 FCR、重複進線率與客訴量作為驗收指標。\n旺季前串好購後資訊。 物流狀態、退貨規則與退款進度接入客服系統與自助查詢，退貨進線另設分類統計。\nAI 內容先標示再上線。 商品圖與客服回覆中的 AI 生成內容清楚標示，客訴原因加入「與圖片不符」代碼。\n定期做跨通路一致性檢測。 每季以同一問題測試電話、LINE、官網與 App，記錄答案落差與重述次數。\n對照上期回顧\n上期（第 14 期）談客服營運 KPI 的口徑與年終檢討；本期回到客戶體驗，延續第 9 期對信任缺口的觀察，焦點放在跨通路斷點、CX 權責與旺季購後體驗。\n結論\n東州集團觀點：AI 不會把客服中心整個取代，而是把真人客服的角色重新定義。未來企業比的不再是有沒有 AI，而是 AI 跟真人能不能合作得好。\n需要協助？東州集團提供以下服務\nAI 客服導入\n全渠道客服整合\nCRM 串接\n客服中心委外\nAI Agent 規劃\n客服流程優化\n出處彙整\n2026-08-03｜Forrester｜[Emotion Leads CX Quality Rebound In The US](https://www.forrester.com/blogs/emotion-leads-cx-quality-rebound-in-the-us/)\n2026-10-27｜Baymard Institute｜[AI Engagement Quantitative UX: 2 High-Level Takeaways from 20+ Charts](https://baymard.com/research-articles/ai-engagement-quantitative-ux-insights-2026)\n2026-11-16｜CX Dive｜[How one energy company uses CX to drive customer retention](https://www.customerexperiencedive.com/news/energy-company-cx-drive-customer-retention/874683/)\n2026-11-17｜CX Dive｜[CIOs own the CX tech decision. CX leaders own the outcome.](https://www.customerexperiencedive.com/news/cio-own-cx-tech-decision-cx-leaders-own-outcome/874804/)\n2026-11-18｜匯流新聞網｜[台灣客服中心評鑑 9大業種金獎企業揭曉聚焦人機協作與服務體驗](https://cnews.com.tw/204261118a07/)\n2026-11-18｜工商時報｜[AI客服上前線 迎接服務新考驗](https://www.ctee.com.tw/news/20261118700159-431307)\n2026-11-19｜工商時報｜[2026臺灣客服中心評鑑頒獎》好服務從給更多走向更省心](https://www.ctee.com.tw/news/20261119700142-439901)\n2026-11-19｜CX Dive｜[Most companies use AI in CX silos. The next step is connecting them.](https://www.customerexperiencedive.com/news/most-companies-use-ai-cx-silos-next-step-connecting-them/875083/)\n2026-11-19｜DHL Group｜[From Shopping to ShoppAIng: Nearly nine in ten shoppers use or plan to use AI to find the best price](https://group.dhl.com/en/media-relations/press-releases/2026/nearly-nine-in-ten-shoppers-use-or-plan-to-use-ai-to-find-the-best-price.html)",
+      "faq": [
+        {
+          "q": "全通路客服要從哪裡開始改善？",
+          "a": "先針對前五大進線原因畫出處理路徑，標出換系統、換部門、換通路的節點。依進線量排序，優先打通查詢量最大的兩到三個節點，再評估 AI 自動處理。"
+        },
+        {
+          "q": "為什麼導入新系統後，客戶體驗沒有明顯改善？",
+          "a": "常見原因是系統選型與體驗成果分屬不同部門。8x8 調查中，65% 美國科技主管受訪者表示 CIO 是 CX 科技的主要決策者。建議指定單一負責主管，並讓 IT 與客服共用 FCR、重複進線率與客訴量作為驗收指標。"
+        },
+        {
+          "q": "年底旺季客服應該優先準備什麼？",
+          "a": "DHL 調查顯示 77% 黑色星期五購物者表示若不信任配送或退貨服務商，會放棄購買。建議旺季前把物流狀態、退貨規則與退款進度串進客服系統與自助查詢，並另設退貨進線分類統計。"
+        },
+        {
+          "q": "AI 生成的商品圖或客服回覆需要標示嗎？",
+          "a": "Baymard 調查中，60% 網購者表示得知商品圖由 AI 生成會降低購買信心，其中 17% 表示信心不足到不會購買。建議把 AI 內容標示納入上架與客服規範，並以「與圖片不符」客訴代碼追蹤影響。"
+        },
+        {
+          "q": "企業如何自我檢測跨通路服務的一致性？",
+          "a": "可參考神秘客做法，每季以同一問題分別從電話、LINE、官網與 App 詢問。記錄答案是否一致、換通路後是否需要重述，作為改善排序依據。"
+        }
+      ],
+      "related_slugs": [],
+      "published": true,
+      "publish_date": "2026-11-27",
+      "is_featured": false,
+      "sort_order": 14,
+      "order": 14,
+      "seo_title": "2026 客戶體驗趨勢解析：全通路轉接斷點、CX 權責歸屬、旺季配送退貨信任與台灣客服中心評鑑五大重點",
+      "seo_description": "客戶體驗卡在哪裡？SAP 調查八成 CX 主管承認跨通路轉接卡關，DHL 指出 77% 黑色星期五購物者因配送退貨不信任放棄購買。本期解析全通路客服斷點、CX 權責與 AI客服 落地，附客服中心五個實務建議與完整出處。",
       "og_image": ""
     }
   ],
